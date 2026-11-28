@@ -25,7 +25,7 @@ if (reduce) {
   setTimeout(function type() {
     out.textContent = text.slice(0, ++i);
     if (i < text.length) setTimeout(type, 45 + Math.random() * 50);
-  }, 900);
+  }, 300);
 }
 
 // Darken the nav once the page scrolls
